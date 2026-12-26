@@ -26,3 +26,13 @@ npm start -- --port 8089
 ```
 
 To build the site into `_site/` without serving it, run `npm run build`.
+
+## Deploying
+
+The site is hosted on GitHub Pages from the `gh-pages` branch. Pushing to `main` does **not** publish changes; to deploy, run:
+
+```sh
+npm run deploy
+```
+
+This builds the site and pushes the contents of `_site/` to the `gh-pages` branch, which GitHub Pages then publishes to [eladavron.com](https://eladavron.com).
