@@ -29,10 +29,10 @@ To build the site into `_site/` without serving it, run `npm run build`.
 
 ## Deploying
 
-The site is hosted on GitHub Pages from the `gh-pages` branch. Pushing to `main` does **not** publish changes; to deploy, run:
+The site is deployed to GitHub Pages automatically by the [Deploy to GitHub Pages](.github/workflows/deploy.yml) workflow on every push to `main`. It builds the site with Eleventy and publishes `_site/` to [www.eladavron.com](https://www.eladavron.com).
+
+To redeploy without pushing, run the workflow manually from the repository's **Actions** tab, or with the GitHub CLI:
 
 ```sh
-npm run deploy
+gh workflow run deploy.yml
 ```
-
-This builds the site and pushes the contents of `_site/` to the `gh-pages` branch, which GitHub Pages then publishes to [eladavron.com](https://eladavron.com).
