@@ -3,6 +3,13 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+    # Only files that affect the built site; add any new build inputs here.
+    paths:
+      - 'src/**'
+      - 'lib/**'
+      - '.eleventy.js'
+      - 'package.json'
+      - '.github/workflows/deploy.yml'
   workflow_dispatch:
 
 permissions:
