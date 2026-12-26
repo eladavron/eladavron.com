@@ -476,57 +476,76 @@ a:hover {
   margin-right: auto;
 }
 
-.timeline-item {
+/*
+ * A single line per timeline runs from the first item's dot to the last
+ * marker. All markers and the line share the --timeline-rail x-position.
+ */
+.timeline {
+  --timeline-indent: 2rem;
+  --timeline-rail: 5px;
+  --timeline-logo-height: 2rem;
   position: relative;
-  padding-left: 2rem;
-  padding-bottom: 1.5rem;
-  padding-top: 1.1rem;
-  margin-top: -1.1rem;
+  list-style: none;
+  padding-left: var(--timeline-indent);
 }
 
-.timeline-item::after {
+.timeline::before {
   content: '';
   position: absolute;
-  left: 1px;
-  top: 1.8rem;
-  bottom: 0;
+  left: var(--timeline-rail);
+  translate: -50% 0;
   width: 2px;
+  top: calc(var(--timeline-logo-height) / 2);
+  /* Fallback: assumes the last marker is a single-line bullet */
+  bottom: 0.5lh;
   background-color: var(--border-color);
-  z-index: 0;
 }
 
-.timeline-item:first-child {
-  margin-top: 0;
-  padding-top: 1.3rem;
+@supports (anchor-name: --a) {
+  /* When both match, the later one in tree order (the last bullet) wins */
+  .timeline-item:last-child h3,
+  .timeline-item:last-child li:last-child {
+    anchor-name: --timeline-end;
+  }
+
+  .timeline::before {
+    bottom: calc(anchor(--timeline-end top) - var(--timeline-logo-height) / 2);
+  }
+
+  .timeline:has(.timeline-item:last-child li:last-child)::before {
+    bottom: calc(anchor(--timeline-end top) - 0.5lh);
+  }
 }
 
-.timeline-item:first-child::after {
-  top: 1.3rem;
+.timeline-item {
+  padding-bottom: 1.5rem;
 }
 
-.timeline-item:last-child::after {
-  display: none;
+.timeline-item:last-child {
+  padding-bottom: 0;
 }
 
-.timeline-item:only-child::after {
-  display: none;
-}
+/*
+ * Per-logo dot color and optical center. --timeline-dot-y is the logo's
+ * alpha-weighted center of mass as a fraction of its height, so the dot lines
+ * up with where the logo's visual weight sits rather than its bounding box.
+ */
+.timeline-item:has(img[src$="/Intel.png"])   { --timeline-dot: #0068b5; --timeline-dot-y: 0.576; }
+.timeline-item:has(img[src$="/GEHC.svg"])    { --timeline-dot: #640acd; --timeline-dot-y: 0.499; }
+.timeline-item:has(img[src$="/AWS.svg"])     { --timeline-dot: #ff9900; --timeline-dot-y: 0.463; }
+.timeline-item:has(img[src$="/SpaceIL.png"]) { --timeline-dot: #0063be; --timeline-dot-y: 0.54; }
+.timeline-item:has(img[src$="/HaifaU.png"])  { --timeline-dot: #01bce8; --timeline-dot-y: 0.515; }
 
-.timeline-item::before {
+.timeline-header h3::before {
   content: '';
   position: absolute;
-  left: -3px;
-  top: 1.8rem;
+  left: calc(var(--timeline-rail) - var(--timeline-indent));
+  top: calc(var(--timeline-logo-height) * var(--timeline-dot-y, 0.5));
+  translate: -50% -50%;
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background-color: var(--primary-color);
-  border: none;
-  z-index: 1;
-}
-
-.timeline-item:first-child::before {
-  top: 0.8rem;
+  background-color: var(--timeline-dot, var(--primary-color));
 }
 
 .timeline-header {
@@ -538,6 +557,7 @@ a:hover {
 }
 
 .timeline-header h3 {
+  position: relative;
   margin: 0;
   font-size: 1.25rem;
   color: var(--text-color);
@@ -548,7 +568,7 @@ a:hover {
 }
 
 .timeline-logo {
-  height: 2rem;
+  height: var(--timeline-logo-height);
   width: auto;
   object-fit: contain;
 }
@@ -573,22 +593,24 @@ a:hover {
 }
 
 .timeline-item li {
-  margin-bottom: 0.5rem;
   position: relative;
-  padding-left: 0;
+}
+
+.timeline-item li:not(:last-child) {
+  margin-bottom: 0.5rem;
 }
 
 .timeline-item li::before {
   content: '';
   position: absolute;
-  left: -2.14rem;
-  top: 0.6rem;
+  left: calc(var(--timeline-rail) - var(--timeline-indent));
+  top: 0.5lh;
+  translate: -50% -50%;
   width: 4px;
   height: 4px;
   border-radius: 50%;
   background-color: #f0f5ff;
   border: 2px solid #93b5ff;
-  z-index: 1;
 }
 
 .contact-info {
@@ -924,8 +946,7 @@ section, .timeline-section, .contact-info {
   margin-top: 2rem;
 }
 
-.timeline-item::before {
-  background-color: var(--secondary-color);
+.timeline-header h3::before {
   box-shadow: 0 0 0 3px var(--surface-strong);
 }
 
@@ -953,32 +974,14 @@ footer {
     font-size: 1.35rem;
   }
 
+  .timeline {
+    --timeline-indent: 1.25rem;
+    --timeline-logo-height: 1.5rem;
+    line-height: 1.5;
+  }
+
   .timeline-item {
-    padding-left: 1.25rem;
-    padding-top: 0.95rem;
     padding-bottom: 1rem;
-    margin-top: -0.95rem;
-  }
-
-  .timeline-item::before {
-    top: 1.45rem;
-    left: -4px;
-  }
-
-  .timeline-item::after {
-    top: 1.45rem;
-  }
-
-  .timeline-item:first-child {
-    padding-top: 0.95rem;
-  }
-
-  .timeline-item:first-child::before {
-    top: 0.45rem;
-  }
-
-  .timeline-item:first-child::after {
-    top: 0.95rem;
   }
 
   .timeline-header {
@@ -996,7 +999,6 @@ footer {
   }
 
   .timeline-logo {
-    height: 1.5rem;
     max-width: 6.5rem;
   }
 
@@ -1006,14 +1008,8 @@ footer {
     color: #475569;
   }
 
-  .timeline-item li {
+  .timeline-item li:not(:last-child) {
     margin-bottom: 0.4rem;
-    line-height: 1.5;
-  }
-
-  .timeline-item li::before {
-    left: -1.42rem;
-    top: 0.52rem;
   }
 
   .logo-wrapper {
