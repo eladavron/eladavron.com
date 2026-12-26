@@ -4,6 +4,10 @@
 
 Pages in `src/` must stay plain Markdown with no inline HTML, classes, or attribute syntax. Styled designs come from each page's layout (`home.njk`, `timeline.njk`, `projects.njk`, `contact.njk`), which passes the rendered Markdown through the matching filter in `lib/designs.js` to produce the markup `src/css/style.css` expects. The Markdown conventions are documented in `README.md`; when adding a design, add a filter and layout rather than HTML in the content.
 
+## Deployment
+
+`.github/workflows/deploy.yml` deploys only when a push changes a path in its `on.push.paths` list. When adding a file or directory the build depends on (for example, a new config file or data directory), add it to that list and to the matching sentence in `README.md`.
+
 ## Experience timeline (`src/about.md`)
 
 Each entry is a `### ![Logo](/img/Logo.png) Name *dates*` heading, which the `timeline` filter turns into an `<li class="timeline-item">` inside an `<ol class="timeline">`, with the logo as an `<img class="timeline-logo">` in the header's `<h3>`. Its dot's color and vertical position come from a per-logo rule in `src/css/style.css`, keyed by the image filename:

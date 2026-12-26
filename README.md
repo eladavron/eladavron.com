@@ -6,7 +6,7 @@ Source code for my personal website built with [11ty (Eleventy)](https://www.11t
 
 It's nothing fancy, but it's mine.
 
-The infrastructure and framework of website was built with the help of GitHub CoPilot using Claude Sonnet 4.5, but the *content* (text) is all my own.
+The infrastructure and framework of website was built with the help of GitHub CoPilot using Claude Sonnet 4.5, but the *content* (text) is all my own. Later modifications of the infra and designs were made with Claude Opus 5.5.
 
 ## Writing Content
 
@@ -46,7 +46,7 @@ To build the site into `_site/` without serving it, run `npm run build`.
 
 ## Deploying
 
-The site is deployed to GitHub Pages automatically by the [Deploy to GitHub Pages](.github/workflows/deploy.yml) workflow on every push to `main`. It builds the site with Eleventy and publishes `_site/` to [www.eladavron.com](https://www.eladavron.com).
+The site is deployed to GitHub Pages automatically by the [Deploy to GitHub Pages](.github/workflows/deploy.yml) workflow on every push to `main` that changes the site's build inputs (`src/`, `lib/`, `.eleventy.js`, `package.json`, or the workflow itself); changes to other files, such as this README, don't trigger a deploy. It builds the site with Eleventy and publishes `_site/` to [www.eladavron.com](https://www.eladavron.com).
 
 To redeploy without pushing, run the workflow manually from the repository's **Actions** tab, or with the GitHub CLI:
 
