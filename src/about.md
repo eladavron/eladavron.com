@@ -11,10 +11,21 @@ navOrder: 2
     <div class="timeline-item">
         <div class="timeline-header">
             <h3>
+                <img src="/img/Intel.png" alt="Intel Corp. Logo" class="timeline-logo">
+            </h3>
+            <span class="timeline-date">2026 - Current</span>
+        </div>
+        <ul>
+            <li>Software Engineer</li>
+        </ul>
+    </div>
+    <div class="timeline-item">
+        <div class="timeline-header">
+            <h3>
                 <img src="/img/GEHC.svg" alt="GE Healthcare Logo" class="timeline-logo">
                 <span>GE Healthcare</span>
             </h3>
-            <span class="timeline-date">2025 - Current</span>
+            <span class="timeline-date">2025-2026</span>
         </div>
         <ul>
             <li>Senior Software Engineer</li>
