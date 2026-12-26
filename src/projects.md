@@ -12,13 +12,52 @@ Here are some of the projects I've worked on. Each represents a unique challenge
 <div class="projects-grid">
   <div class="project-card">
     <h2>
-    <img src="https://mp-cdn.elgato.com/media/f74ed15b-fe0e-494b-b9c8-01e21bdff6ad/Litra-GlowCommander-app-icon-optimized-05dc3c1e-e9dd-4b99-8dc6-6e93c3835ebc.png" alt="Litra Glow Commander Icon" class="project-icon"/>
+    <img src="https://raw.githubusercontent.com/eladavron/litra-glow-commander/main/com.eladavron.litra-glow-commander.sdPlugin/imgs/logi.png" alt="Litra Glow Commander Icon" class="project-icon"/>
     Litra Glow Commander</h2>
     <div class="project-badges">
-    <a href="https://marketplace.elgato.com/product/litra-glow-commander-f74ed15b-fe0e-494b-b9c8-01e21bdff6ad"><img src="https://img.shields.io/badge/dynamic/json?logo=data:image/svg%2bxml;base64,PHN2ZyB3aWR0aD0iMjMwIiBoZWlnaHQ9IjIzMCIgdmlld0JveD0iMCAwIDIzMCAyMzAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik02My45NzEgMzguNDgzTDY0LjA5MSAzOC41NzNMMTA5LjY5MiA2NC43NzdDMTA3LjQ1MyA3Ny4yODUgMTAwLjg5NCA4OC43MTIgOTEuMTgzIDk2Ljk3NkM4MS4zMTYgMTA1LjM3MyA2OC43NDkgMTEwIDU1Ljc5MSAxMTBDNDEuMTU5IDExMCAyNy40MDMgMTA0LjI4IDE3LjA1IDkzLjg5MUM2LjcwMiA4My41MDIgMSA2OS42ODYgMSA1NUMxIDQwLjMxNCA2LjcwMiAyNi40OTggMTcuMDQ5IDE2LjEwOUMyNy4zOTYgNS43MiA0MS4xNTIgMCA1NS43OSAwQzY2Ljk3MSAwIDc3LjcyIDMuMzYxIDg2Ljg3OSA5LjcxMUM5NS44MjggMTUuOTE3IDEwMi42NzYgMjQuNTQxIDEwNi42OTEgMzQuNjU0QzEwNy4yMDEgMzUuOTUgMTA3LjY3NSAzNy4yODMgMTA4LjA4OSAzOC42MjFMOTguMzQ4IDQ0LjI4N0M5OC4wMTIgNDIuOTQzIDk3LjYxIDQxLjYwNCA5Ny4xNDggNDAuMzAyQzkwLjk0MiAyMi43NDcgNzQuMzE3IDEwLjk0NyA1NS43OSAxMC45NDdDMzEuNTkxIDEwLjk0NyAxMS45MDUgMzAuNzExIDExLjkwNSA1NUMxMS45MDUgNzkuMjg5IDMxLjU5MSA5OS4wNTMgNTUuNzkgOTkuMDUzQzY1LjE5NCA5OS4wNTMgNzQuMTYyIDk2LjEgODEuNzMgOTAuNTA3Qzg5LjE0MiA4NS4wMjcgOTQuNTc5IDc3LjUxOSA5Ny40NTQgNjguNzk5TDk3LjQ4NCA2OC42MDdMNDQuMzAyIDM4LjA2NFY3MS4xODJMNjIuNjM3IDYwLjU3N0w3Mi4wNzggNjUuOTkxTDQ0LjU5NiA4MS44ODlMMzQuODc5IDc2LjMzMVYzMi45NzRMNDQuNTg0IDI3LjM2Mkw2My45NzYgMzguNDg5TDYzLjk3IDM4LjQ4M0g2My45NzFaIiBmaWxsPSJ3aGl0ZSIvPgo8ZyBjbGlwLXBhdGg9InVybCgjY2xpcDBfMTFfNDU2KSI+CjxwYXRoIGQ9Ik0yMzAgOTBDMjMwIDEwMS4wNDYgMjIxLjA0NiAxMTAgMjEwIDExMEMyMDUuOTQyIDExMCAyMDIuMTY2IDEwOC43OTIgMTk5LjAxMyAxMDYuNzE1QzE5NS44NiAxMDQuNjM4IDE5My4zMjkgMTAxLjY5MiAxOTEuNzYyIDk4LjIxOUwxNzcuMjggNjYuMTMxQzE3Ni44ODggNjUuMjYzIDE3Ni4wMTYgNjQuNjU4IDE3NS4wMDEgNjQuNjU4QzE3My45ODYgNjQuNjU4IDE3My4xMTMgNjUuMjY0IDE3Mi43MjIgNjYuMTMzTDE1OC4yNCA5OC4yMTlDMTU1LjEwNSAxMDUuMTY2IDE0OC4xMTggMTEwIDE0MC4wMDEgMTEwQzEyOC45NTYgMTEwIDEyMC4wMDEgMTAxLjA0NiAxMjAuMDAxIDkwQzEyMC4wMDEgODUuOTQyIDEyMS4yMSA4Mi4xNjYgMTIzLjI4NyA3OS4wMTNDMTI1LjM2NCA3NS44NiAxMjguMzEgNzMuMzMgMTMxLjc4MyA3MS43NjJMMTYzLjg3MSA1Ny4yOEMxNjQuNzM5IDU2Ljg4OCAxNjUuMzQzIDU2LjAxNSAxNjUuMzQzIDU1QzE2NS4zNDMgNTMuOTg1IDE2NC43MzggNTMuMTEyIDE2My44NjkgNTIuNzIxTDEzMS43ODIgMzguMjM5QzEyNC44MzUgMzUuMTA0IDEyMCAyOC4xMTcgMTIwIDIwQzEyMCA4Ljk1NSAxMjguOTU1IDAgMTQwIDBDMTQ0LjA1OSAwIDE0Ny44MzUgMS4yMDkgMTUwLjk4OCAzLjI4NkMxNTQuMTQxIDUuMzYzIDE1Ni42NzEgOC4zMDggMTU4LjIzOSAxMS43ODJMMTcyLjcyMSA0My44N0MxNzMuMTEzIDQ0LjczOCAxNzMuOTg2IDQ1LjM0MiAxNzUgNDUuMzQyQzE3Ni4wMTQgNDUuMzQyIDE3Ni44ODkgNDQuNzM3IDE3Ny4yOCA0My44NjhMMTkxLjc2MiAxMS43ODJDMTk0Ljg5NyA0LjgzNSAyMDEuODg0IDAgMjEwIDBDMjIxLjA0NiAwIDIzMCA4Ljk1NSAyMzAgMjBDMjMwIDI0LjA1OCAyMjguNzkxIDI3LjgzNCAyMjYuNzE0IDMwLjk4OEMyMjQuNjM3IDM0LjE0MSAyMjEuNjkyIDM2LjY3MiAyMTguMjE5IDM4LjIzOUwxODYuMTMzIDUyLjcyMUMxODUuMjY0IDUzLjExMiAxODQuNjU4IDUzLjk4NSAxODQuNjU4IDU1QzE4NC42NTggNTYuMTQgMTg1LjM4NiA1Ni45NDMgMTg2LjEzMSA1Ny4yOEwyMTguMjE5IDcxLjc2MkMyMjUuMTY1IDc0Ljg5NyAyMzAgODEuODg0IDIzMCA5MFoiIGZpbGw9IiM0RERBNzkiLz4KPC9nPgo8cGF0aCBkPSJNMTIuNTAxIDEyNUM1LjU5NyAxMjUgMC4wMDEgMTMwLjU5NiAwLjAwMSAxMzcuNUMwLjAwMSAxNDQuNDA0IDUuNTk3IDE1MCAxMi41MDEgMTUwSDc1LjQyMkw5LjA5NCAxOTMuMjMzQzMuNjE5IDE5Ni44MDIgMCAyMDIuOTc4IDAgMjEwQzAgMjIxLjA0NiA4Ljk1NCAyMzAgMjAgMjMwQzI3LjAyMiAyMzAgMzMuMTk4IDIyNi4zOCAzNi43NjYgMjIwLjkwNkw4MC4wMDEgMTU0LjU3OVYyMTcuNUM4MC4wMDEgMjI0LjQwNCA4NS41OTcgMjMwIDkyLjUwMSAyMzBDOTkuNDA1IDIzMCAxMDUuMDAxIDIyNC40MDQgMTA1LjAwMSAyMTcuNVYxMjVIMTIuNTAxWiIgZmlsbD0iI0VBM0I5QyIvPgo8cGF0aCBkPSJNMTc3LjUgMTIwQzE0OC41MDUgMTIwIDEyNSAxNDMuNTA1IDEyNSAxNzIuNVYyMjVIMTc3LjVDMjA2LjQ5NSAyMjUgMjMwIDIwMS40OTUgMjMwIDE3Mi41QzIzMCAxNDMuNTA1IDIwNi40OTUgMTIwIDE3Ny41IDEyMFoiIGZpbGw9IiNGNEI2MzUiLz4KPGRlZnM+CjxjbGlwUGF0aCBpZD0iY2xpcDBfMTFfNDU2Ij4KPHJlY3Qgd2lkdGg9IjExMCIgaGVpZ2h0PSIxMTAiIGZpbGw9IndoaXRlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjApIi8+CjwvY2xpcFBhdGg+CjwvZGVmcz4KPC9zdmc+Cg==&query=download_count&suffix=%20Downloads&label=Marketplace&labelColor=151515&color=204cfe&url=https%3A%2F%2Fmp-gateway.elgato.com%2Fproducts%2Ff74ed15b-fe0e-494b-b9c8-01e21bdff6ad" alt="Badge" /></a></div>
+    <a href="https://marketplace.elgato.com/product/litra-glow-commander-f74ed15b-fe0e-494b-b9c8-01e21bdff6ad"><img src="https://makers.sentinelite.com/badges/v1/f74ed15b-fe0e-494b-b9c8-01e21bdff6ad.svg?metric=downloads&logo=1&marketplace=0&label=Get+it+on+Marketplace&wording=%7Bvalue%7D+Downloads&style=capsule&paddingX=10&paddingY=6" alt="Get it on Marketplace" /></a></div>
     <p>A StreamDeck plugin to control your Logitech Litra Glow light via StreamDeck actions.</p>
     <a href="https://github.com/eladavron/litra-glow-commander" class="project-link">View Source Code →</a>
     <a href="https://marketplace.elgato.com/product/litra-glow-commander-f74ed15b-fe0e-494b-b9c8-01e21bdff6ad" class="project-link">Elgato Marketplace →</a>
+  </div>
+
+  <div class="project-card">
+    <h2>
+    <img src="https://raw.githubusercontent.com/eladavron/nordvpn-streamdeck-plugin/main/assets/marketplace/icon.svg" alt="NordVPN Commander Icon" class="project-icon"/>
+    NordVPN Commander</h2>
+    <div class="project-badges">
+    <a href="https://marketplace.elgato.com/product/nordvpn-commander-93e1b5e1-5cfa-40c8-990b-6abbe2645197"><img src="https://makers.sentinelite.com/badges/v1/93e1b5e1-5cfa-40c8-990b-6abbe2645197.svg?metric=downloads&logo=1&marketplace=0&label=Get+it+on+Marketplace&wording=%7Bvalue%7D+Downloads&style=capsule&paddingX=10&paddingY=6" alt="Get it on Marketplace" /></a></div>
+    <p>A StreamDeck plugin to control the NordVPN Windows app: one-key connect/disconnect, location presets, and live connection status right on your keys.</p>
+    <a href="https://github.com/eladavron/nordvpn-streamdeck-plugin" class="project-link">View Source Code →</a>
+    <a href="https://marketplace.elgato.com/product/nordvpn-commander-93e1b5e1-5cfa-40c8-990b-6abbe2645197" class="project-link">Elgato Marketplace →</a>
+  </div>
+
+  <div class="project-card">
+    <h2>
+    <img src="/img/agent-busylight.svg" alt="Agent Busylight Icon" class="project-icon"/>
+    Agent Busylight
+    </h2>
+    <p>Turns a Kuando Busylight into a status light for AI coding agents (GitHub Copilot and Claude Code): red while the agent is working, green when it's waiting for you, and yellow when it has a question.</p>
+    <a href="https://github.com/eladavron/agent-busylight" class="project-link">View Source Code →</a>
+  </div>
+
+  <div class="project-card">
+    <h2>
+    <img src="/img/agentic-labelmaker.svg" alt="Agentic Labelmaker Icon" class="project-icon"/>
+    Agentic Labelmaker
+    </h2>
+    <p>Have your AI agent print directly to your labelmaker! Ask your coding agent to design a label, review a realistic preview on your exact label stock, and print it once you approve. Supports Marklife, Brother, and Dymo printers.</p>
+    <a href="https://github.com/eladavron/agentic-labelmaker" class="project-link">View Source Code →</a>
+  </div>
+
+  <div class="project-card">
+    <h2>
+    <img src="/img/speakeasy-accent-coach.svg" alt="SpeakEasy Icon" class="project-icon"/>
+    SpeakEasy: Accent Coach
+    </h2>
+    <p>A free, open-source pronunciation and accent coach that runs entirely on your device, scoring your pronunciation sound by sound. Starting with General American English.</p>
+    <p>Currently in early development.</p>
+    <a href="https://github.com/eladavron/speakeasy-accent-coach" class="project-link">View Source Code →</a>
   </div>
 
 <div class="project-card">
