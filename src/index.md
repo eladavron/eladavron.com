@@ -1,19 +1,17 @@
 ---
-layout: base.njk
+layout: home.njk
 title: Home
 inNav: true
 navOrder: 1
 ---
 
-<div class="hero">
-  <h1>Welcome to Elad's Website</h1>
-  <blockquote class="hero-quote">
-    <em>"The method of science is far more important than the findings of science"</em>
-    <div class="quote-attribution">— Carl Sagan</div>
-  </blockquote>
-</div>
+# Welcome to Elad's Website
 
-<img src="/img/elad.jpg" alt="Elad Avron" class="profile-pic"/>
+> "The method of science is far more important than the findings of science"
+>
+> — Carl Sagan
+
+![Elad Avron](/img/elad.jpg)
 
 ## About Me
 

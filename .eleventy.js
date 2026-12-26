@@ -1,4 +1,11 @@
+const designs = require("./lib/designs");
+
 module.exports = function(eleventyConfig) {
+  // Filters that turn plain Markdown output into the site's designs (see lib/designs.js)
+  for (const [name, filter] of Object.entries(designs)) {
+    eleventyConfig.addFilter(name, filter);
+  }
+
   // Copy assets to output
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/assets");

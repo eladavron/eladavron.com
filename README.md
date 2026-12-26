@@ -8,6 +8,23 @@ It's nothing fancy, but it's mine.
 
 The infrastructure and framework of website was built with the help of GitHub CoPilot using Claude Sonnet 4.5, but the *content* (text) is all my own.
 
+## Writing Content
+
+Pages in `src/` are plain Markdown with no inline HTML (enforced by `src/.markdownlint.json`). The page's `layout` turns that Markdown into the styled designs at build time (see `lib/designs.js`), following these conventions:
+
+| Layout | Markdown | Becomes |
+| --- | --- | --- |
+| `home.njk` | A leading `# Heading` followed by a `>` blockquote; the quote's last paragraph is the attribution | Hero with quote |
+| | A paragraph containing only an image | Profile picture |
+| `timeline.njk` | Each `## Section` | Timeline |
+| | Each `### ![Logo](/img/logo.png) Name *2020-2021*` heading (name optional), followed by a list or paragraph | Timeline entry with its dates |
+| `projects.njk` | Each `## ![Icon](/img/icon.svg) Name` heading (one that starts with an image) | Project card; consecutive cards form a grid |
+| | Inside a card, a paragraph of only image links | Badge row |
+| | Inside a card, a paragraph of only plain links | Card links |
+| `contact.njk` | A `### Heading` followed by a list of `**Label:** [text](url)` items | Contact card, with icons for email, GitHub, LinkedIn, and Bluesky links |
+
+Other Markdown renders as usual. For a plain page, use `layout: base.njk`.
+
 ## Local Preview
 
 Requires [Node.js](https://nodejs.org/).

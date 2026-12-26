@@ -1,8 +1,12 @@
 # Copilot Instructions
 
+## Content is pure Markdown
+
+Pages in `src/` must stay plain Markdown with no inline HTML, classes, or attribute syntax. Styled designs come from each page's layout (`home.njk`, `timeline.njk`, `projects.njk`, `contact.njk`), which passes the rendered Markdown through the matching filter in `lib/designs.js` to produce the markup `src/css/style.css` expects. The Markdown conventions are documented in `README.md`; when adding a design, add a filter and layout rather than HTML in the content.
+
 ## Experience timeline (`src/about.md`)
 
-Each entry is an `<li class="timeline-item">` inside an `<ol class="timeline">`, with the logo as an `<img class="timeline-logo">` in the header's `<h3>`. Its dot's color and vertical position come from a per-logo rule in `src/css/style.css`, keyed by the image filename:
+Each entry is a `### ![Logo](/img/Logo.png) Name *dates*` heading, which the `timeline` filter turns into an `<li class="timeline-item">` inside an `<ol class="timeline">`, with the logo as an `<img class="timeline-logo">` in the header's `<h3>`. Its dot's color and vertical position come from a per-logo rule in `src/css/style.css`, keyed by the image filename:
 
 ```css
 .timeline-item:has(img[src$="/Intel.png"]) { --timeline-dot: #0068b5; --timeline-dot-y: 0.576; }

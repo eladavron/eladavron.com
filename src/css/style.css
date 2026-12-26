@@ -352,6 +352,7 @@ a:hover {
   margin-left: auto;
   margin-right: auto;
   padding: 0 2rem;
+  font-style: italic;
 }
 
 .hero-quote .quote-attribution {
